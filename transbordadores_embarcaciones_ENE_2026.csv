@@ -1,0 +1,5 @@
+servicio,empresa,ruta,movimiento,arribos,pasajeros,toneladas,vehiculos_pasaje,vehiculos_carga,mes,anio
+transbordador,Baja Ferries,"La Paz, B.C - Mazatlán",entrada,13,3631,21514,677,1371,enero,2026
+transbordador,Baja Ferries,Mazatlán - la Paz B.C,salida,13,4532,46310,758,1580,enero,2026
+transbordador,Transportación Marítima de California,"La Paz, B.C - Mazatlán",entrada,14,808,20716,295,1159,enero,2026
+transbordador,Transportación Marítima de California,Mazatlán - la Paz B.C,salida,14,850,36286,243,1291,enero,2026
